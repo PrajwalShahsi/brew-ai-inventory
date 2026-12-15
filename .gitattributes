@@ -1,0 +1,2 @@
+# Ensure shell scripts always keep Unix LF line endings across Windows & Linux
+*.sh text eol=lf

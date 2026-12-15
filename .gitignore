@@ -1,0 +1,60 @@
+# Local AI model weights & runtimes (never commit large weights or binaries)
+models/
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.exe
+*.dll
+*.so
+*.so.*
+*.dylib
+linux_deploy/llama-server-linux-x64.*
+
+# Local production databases, backups, exports & vendor documents
+data/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.pdf
+*.xlsx
+*.xls
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python bytecode, virtual environments & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Logs & OS / editor artifacts
+*.log
+logs/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local-only personal notes, scratch scripts & internal agent state
+INTERVIEW_CHEATSHEET.md
+GEMINI.md
+STATE.md
+scripts/run_dad_demo.py
